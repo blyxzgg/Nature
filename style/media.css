@@ -1,0 +1,322 @@
+@media (max-width:1200px) {
+    .nav__bottom h1 {
+        font-size: 76px;
+    }
+
+    .container {
+        max-width: 1000px;
+    }
+
+    .gallery__collage {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .gallery__bottom {
+        gap: 5px;
+    }
+
+    .gallery__bottom-right {
+        gap: 5px;
+    }
+
+    .gallery__bottom-right-bottom,
+    .gallery__bottom-right-top {
+        gap: 5px;
+    }
+
+    .gallery__top img {
+        max-width: 900px;
+    }
+
+    .gallery__bottom-left img {
+        display: none;
+    }
+}
+
+@media (max-width:1050px) {
+    .contacts {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .contacts__left {
+        display: flex;
+        flex-direction: row;
+        gap: 200px;
+        align-items: center;
+    }
+
+    .nav__top {
+        padding: 10px 100px;
+    }
+}
+
+@media (max-width:900px) {
+    .about {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about__info {
+        display: flex;
+        align-items: center;
+    }
+
+    .about__info p {
+        max-width: 550px;
+        text-align: center;
+    }
+
+    .gallery {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .projects {
+        align-items: center;
+    }
+
+    .projects__list-link {
+        gap: 40px;
+    }
+
+    .nav__top {
+        padding: 10px 40px;
+    }
+
+    .nav__bottom h1 {
+        font-size: 56px;
+    }
+
+    .gallery__top img {
+        max-width: 700px;
+    }
+}
+
+@media (max-width:900px) {
+    .nav__top {
+        padding: 10px 20px;
+    }
+
+    .nav__bottom h1 {
+        margin-top: 28%;
+    }
+}
+
+@media (max-width:750px) {
+    .projects__list-link {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project__descr {
+        gap: 15px;
+    }
+
+    .contacts__right img {
+        max-width: 600px;
+        height: auto;
+    }
+
+    .gallery__top img {
+        max-width: 600px;
+    }
+
+    .nav__list {
+        gap: 25px;
+    }
+}
+
+@media (max-width:650px) {
+    .contacts {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .contacts__left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nav__bottom h1 {
+        margin-top: 35%;
+        font-size: 46px;
+    }
+
+    .footer__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 80px;
+    }
+
+    .footer__list1 {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .footer__list2 {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .footer__content div {
+        gap: 10px;
+        align-items: center;
+    }
+
+}
+
+@media (max-width:600px) {
+    .contacts__right img {
+        max-width: 500px;
+        height: auto;
+    }
+
+    .gallery__top img {
+        max-width: 500px;
+    }
+
+    .gallery__bottom img {
+        max-width: 200px;
+        height: auto;
+    }
+
+    .about p {
+        max-width: 400px;
+    }
+
+    .about__photo img {
+        max-width: 400px;
+        height: auto;
+    }
+
+    .nav__bottom h1 {
+        margin-top: 40%;
+        font-size: 40px;
+    }
+
+    .nav__bottom h4 {
+        font-size: 30px;
+    }
+
+    .nav__top p {
+        display: none;
+    }
+}
+
+@media (max-width:500px) {
+    .nav__bottom h1 {
+        margin-top: 45%;
+        font-size: 35px;
+    }
+
+    .nav__bottom h4 {
+        font-size: 25px;
+    }
+
+    .gallery__top img {
+        max-width: 400px;
+    }
+
+    .gallery__bottom img {
+        max-width: 170px;
+        height: auto;
+    }
+
+    .contacts__right img {
+        max-width: 400px;
+        height: auto;
+    }
+
+    .projects__list-link img {
+        max-width: 400px;
+    }
+
+    .nav__list {
+        gap: 18px;
+    }
+
+    .nav__top {
+        padding: 10px 0px;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .nav__list {
+        position: absolute;
+        top: 77px;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.85);
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 40px 0;
+        transform: translateY(-200%);
+        transition: transform 0.3s ease-in-out;
+        z-index: 25;
+    }
+
+    .nav__list.active {
+        transform: translateY(0);
+    }
+
+    .nav__top {
+        padding: 10px 30px;
+    }
+}
+
+@media (max-width:400px) {
+
+    .projects__list-link img {
+        max-width: 320px;
+    }
+
+    .gallery__top img {
+        max-width: 320px;
+    }
+
+    .gallery__bottom img {
+        max-width: 140px;
+        height: auto;
+    }
+
+    .about__photo img {
+        max-width: 320px;
+        height: auto;
+    }
+
+    .contacts__right img {
+        max-width: 320px;
+        height: auto;
+    }
+
+    .nav__bottom h1 {
+        margin-top: 80%;
+        font-size: 28px;
+    }
+
+    .nav__bottom h4 {
+        font-size: 18px;
+    }
+}
